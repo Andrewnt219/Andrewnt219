@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider next build",
     "start": "next start"
   },
   "dependencies": {
@@ -50,7 +50,7 @@
     "eslint-plugin-react": "7.x",
     "eslint-plugin-react-hooks": "2.x",
     "responsive-loader": "^2.0.2",
-    "sharp": "^0.25.4",
+    "sharp": "^0.35.6",
     "typescript": "^3.9.7"
   },
   "babelMacros": {
@@ -61,5 +61,15 @@
       "debugPlugins": false,
       "debug": false
     }
+  },
+  "resolutions": {
+    "@babel/runtime": "^7.26.10",
+    "browserslist": "^4.28.7",
+    "node-fetch": "^2.6.7",
+    "object-path": "~0.11.8",
+    "semver": "^7.5.2",
+    "shell-quote": "^1.9.0",
+    "terser": "^4.8.2",
+    "tmp": "~0.2.6"
   }
 }
